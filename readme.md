@@ -19,9 +19,7 @@ Siapa pula yang tidak mengenal gaya 'grunge' yang muncul di tahun 90-an, *style*
 ![mood](mood.jpg)
 Dalam penelitian tahun 1998 yang diterbitkan di jurnal ***Alternative Therapies in Health and Medicine***, **Rollin McCraty** dan timnya menyimpulkan bahwa:
 
-```
-Rollin McCraty dan timnya menyimpulkan bahwa mendengarkan jenis musik yang berbeda selama 15 menit saja dapat mengubah suasana hati, tingkat ketegangan, dan kejernihan mental secara signifikan.
-```
+>Rollin McCraty dan timnya menyimpulkan bahwa mendengarkan jenis musik yang berbeda selama 15 menit saja dapat mengubah suasana hati, tingkat ketegangan, dan kejernihan mental secara signifikan.
 
 Berikut adalah efek mood berdasarkan genrenya:
 
